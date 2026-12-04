@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/favicon-180.png">
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="style.css?v=14">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -178,10 +178,48 @@
           </ul>
         </div>
         <div class="product-visual">
-          <div class="dashboard-frame">
-            <img src="assets/flipbase/dashboard.png?v=2" alt="FlipBase Dashboard mit Umsatz, Profit und Lagerbestand">
+          <div class="fb-hub" role="img" aria-label="FlipBase in der Mitte, verbunden mit Lager, Marktplätzen, Versand und Retouren">
+            <svg class="fb-hub-lines" viewBox="0 0 600 500" aria-hidden="true">
+              <path id="fb-orbit" class="fb-orbit" d="M300 31 A268 219 0 1 1 299.9 31 Z"/>
+              <path id="fb-s1" class="fb-spoke" d="M110 95 L300 250"/>
+              <path id="fb-s2" class="fb-spoke" d="M490 95 L300 250"/>
+              <path id="fb-s3" class="fb-spoke" d="M490 405 L300 250"/>
+              <path id="fb-s4" class="fb-spoke" d="M110 405 L300 250"/>
+              <circle class="fb-dot" r="4"><animateMotion dur="14s" repeatCount="indefinite"><mpath href="#fb-orbit"/></animateMotion></circle>
+              <circle class="fb-dot" r="4"><animateMotion dur="14s" begin="-7s" repeatCount="indefinite"><mpath href="#fb-orbit"/></animateMotion></circle>
+              <circle class="fb-dot fb-dot-sm" r="3"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#fb-s1"/></animateMotion></circle>
+              <circle class="fb-dot fb-dot-sm" r="3"><animateMotion dur="3s" begin="-0.75s" repeatCount="indefinite"><mpath href="#fb-s2"/></animateMotion></circle>
+              <circle class="fb-dot fb-dot-sm" r="3"><animateMotion dur="3s" begin="-1.5s" repeatCount="indefinite"><mpath href="#fb-s3"/></animateMotion></circle>
+              <circle class="fb-dot fb-dot-sm" r="3"><animateMotion dur="3s" begin="-2.25s" repeatCount="indefinite"><mpath href="#fb-s4"/></animateMotion></circle>
+            </svg>
+            <div class="fb-core">
+              <span class="fb-ring"></span>
+              <span class="fb-ring fb-ring-2"></span>
+              <img src="assets/logos/flipbase-logo.png?v=2" alt="">
+            </div>
+            <div class="fb-node fb-n1">
+              <img src="assets/icons/package.svg?v=2" alt="">
+              <strong>Lager</strong>
+              <span>Bestand immer aktuell</span>
+            </div>
+            <div class="fb-node fb-n2">
+              <img src="assets/icons/shop.svg?v=2" alt="">
+              <strong>Marktplätze</strong>
+              <span>eBay, Kaufland &amp; Co.</span>
+              <em class="fb-chip">Retoure neu gelistet</em>
+            </div>
+            <div class="fb-node fb-n3">
+              <img src="assets/icons/shipped.svg?v=2" alt="">
+              <strong>Verkauf &amp; Versand</strong>
+              <span>Gewinn pro Verkauf</span>
+            </div>
+            <div class="fb-node fb-n4">
+              <img src="assets/icons/retoure.svg?v=1" alt="">
+              <strong>Retouren</strong>
+              <span>automatisch neu gelistet</span>
+            </div>
           </div>
-          <p class="photo-caption">Beispielwerte zur Veranschaulichung</p>
+          <p class="photo-caption fb-caption">Alles läuft in FlipBase zusammen.</p>
         </div>
       </div>
     </section>
